@@ -1,0 +1,21 @@
+ÉLUE · COMO PUBLICAR
+
+1. Envie para o GitHub tudo o que está nesta pasta, mantendo a pasta "api":
+   index.html, package.json, vercel.json e api/loja.js
+
+2. Na Vercel, importe o repositório. Framework Preset: Other. Não mude mais nada.
+
+3. No projeto, abra Storage e conecte:
+   - Upstash Redis: pode ser o mesmo banco dos seus outros sites.
+     Tudo da Élue fica em chaves que começam com "elue:".
+   - Blob: crie com acesso PUBLIC. Blob privado não mostra as fotos no site.
+
+4. Faça um Redeploy, para o projeto enxergar as conexões.
+
+5. Abra o site, vá até o rodapé e toque em "Administrador"
+   (ou abra seusite.com/#/admin). Crie o usuário e a senha.
+   Faça isso logo depois de publicar: vale o primeiro acesso criado.
+
+ESQUECI A SENHA
+No Upstash, abra o Data Browser e apague só a chave "elue:admin".
+O próximo acesso ao painel cria um login novo. Produtos e textos continuam.
